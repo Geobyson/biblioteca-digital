@@ -11,4 +11,9 @@ public class InicioController {
     public String mostrarInicio() {
         return "inicio";
     }
+
+    @GetMapping("/aluno/teste")
+    public String testeAluno() {
+        return "teste-aluno";
+    }
 }

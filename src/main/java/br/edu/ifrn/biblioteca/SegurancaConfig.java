@@ -23,6 +23,15 @@ public class SegurancaConfig {
         http
             .authorizeHttpRequests(auth -> auth
                 .requestMatchers("/cadastro", "/login").permitAll()
+
+                .requestMatchers("/admin/**").hasRole("ADMIN")
+
+                .requestMatchers("/bibliotecario/**")
+                .hasAnyRole("BIBLIOTECARIO", "ADMIN")
+
+                .requestMatchers("/aluno/**")
+                .hasAnyRole("ALUNO", "ADMIN")
+
                 .anyRequest().authenticated()
             )
             .formLogin(form -> form
