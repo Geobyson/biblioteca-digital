@@ -33,4 +33,3 @@ build/
 .vscode/
 
 # Configuracoes locais e credenciais
-src/main/resources/application.properties
