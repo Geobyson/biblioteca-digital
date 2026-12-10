@@ -1,0 +1,21 @@
+
+<!DOCTYPE html>
+<html lang="pt-br" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Biblioteca Digital</title>
+</head>
+<body>
+
+    <h1>Biblioteca Digital</h1>
+
+    <h2>Bem-vindo ao sistema!</h2>
+
+    <p>Você está conectado.</p>
+
+    <form th:action="@{/logout}" method="post">
+        <button type="submit">Sair</button>
+    </form>
+
+</body>
+</html>
