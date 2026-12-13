@@ -16,4 +16,14 @@ public class InicioController {
     public String testeAluno() {
         return "teste-aluno";
     }
+   
+    @GetMapping("/bibliotecario/teste")
+    public String testeBibliotecario() {
+        return "teste-bibliotecario";
+    }
+
+    @GetMapping("/admin/teste")
+    public String testeAdmin() {
+        return "teste-admin";
+    }
 }
