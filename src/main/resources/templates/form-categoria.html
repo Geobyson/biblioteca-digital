@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html lang="pt-br" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastrar Categoria</title>
+</head>
+<body>
+
+    <h1>Cadastro de Categorias</h1>
+
+    <p th:if="${param.sucesso}">
+        Categoria cadastrada com sucesso!
+    </p>
+
+    <form th:action="@{/bibliotecario/categorias/salvar}"
+          th:object="${categoria}" method="post">
+
+        <label>Nome:</label>
+        <input type="text" th:field="*{nome}" maxlength="100" required>
+        <br><br>
+
+        <label>Descrição:</label>
+        <textarea th:field="*{descricao}" maxlength="255"></textarea>
+        <br><br>
+
+        <button type="submit">Cadastrar Categoria</button>
+
+    </form>
+
+</body>
+</html>
